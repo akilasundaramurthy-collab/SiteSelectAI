@@ -1,0 +1,11 @@
+study_id,work_package,review_calendar_id,site_selection_priority,handover_target_as_of_prior,handover_target_as_of_current,decision_due_date,assigned_manager,brief_approved
+STU-001,Additional Site Identification,DEMO-TEAM,Standard,6,7,2027-01-08,SSM-DEMO,Yes
+STU-002,Additional Site Identification,DEMO-TEAM,High,7,8,2026-12-24,SSM-DEMO,Yes
+STU-003,Additional Site Identification,DEMO-TEAM,High,6,7,2026-12-24,SSM-DEMO,Yes
+STU-004,Additional Site Identification,DEMO-TEAM,Standard,6,7,2027-01-08,SSM-DEMO,Yes
+STU-005,Additional Site Identification,DEMO-TEAM,Standard,5,6,2027-01-08,SSM-DEMO,Yes
+STU-006,Additional Site Identification,DEMO-TEAM,High,6,7,2026-12-24,SSM-DEMO,Yes
+STU-007,Additional Site Identification,DEMO-TEAM,Standard,6,7,2026-12-24,SSM-DEMO,Yes
+STU-008,Additional Site Identification,DEMO-TEAM,Standard,6,7,2027-01-08,SSM-DEMO,Yes
+STU-009,Additional Site Identification,DEMO-TEAM,Standard,7,8,2027-01-08,SSM-DEMO,Yes
+STU-010,Additional Site Identification,DEMO-TEAM,Standard,5,6,2027-01-08,SSM-DEMO,Yes

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "siteselect-ai"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "pandas>=2.2,<4", "streamlit>=1.45,<2",
+  "langchain>=1,<2", "langgraph>=1,<2", "langgraph-checkpoint-sqlite>=3,<5",
+  "langchain-google-genai>=4.6,<5", "langchain-mistralai>=1,<2",
+  "google-genai>=3.12,<4", "mistralai>=2.10,<3", "pinecone>=11.1,<12", "pydantic>=2.10,<3",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]

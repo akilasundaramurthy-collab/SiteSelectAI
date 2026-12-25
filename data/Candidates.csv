@@ -1,0 +1,101 @@
+candidate_id,study_id,candidate_name,country,owner
+CAND-001,STU-001,Demo Candidate 001,United Kingdom,SSS-03
+CAND-002,STU-001,Demo Candidate 002,Spain,SSS-04
+CAND-003,STU-001,Demo Candidate 003,Poland,SSS-05
+CAND-004,STU-001,Demo Candidate 004,Japan,SSS-01
+CAND-005,STU-001,Demo Candidate 005,United States,SSS-02
+CAND-006,STU-001,Demo Candidate 006,United Kingdom,SSS-03
+CAND-007,STU-001,Demo Candidate 007,Spain,SSS-04
+CAND-008,STU-001,Demo Candidate 008,Poland,SSS-05
+CAND-009,STU-001,Demo Candidate 009,Japan,SSS-01
+CAND-010,STU-001,Demo Candidate 010,United States,SSS-02
+CAND-011,STU-002,Demo Candidate 011,United Kingdom,SSS-04
+CAND-012,STU-002,Demo Candidate 012,Spain,SSS-05
+CAND-013,STU-002,Demo Candidate 013,Poland,SSS-01
+CAND-014,STU-002,Demo Candidate 014,Japan,SSS-02
+CAND-015,STU-002,Demo Candidate 015,United States,SSS-03
+CAND-016,STU-002,Demo Candidate 016,United Kingdom,SSS-04
+CAND-017,STU-002,Demo Candidate 017,Spain,SSS-05
+CAND-018,STU-002,Demo Candidate 018,Poland,SSS-01
+CAND-019,STU-002,Demo Candidate 019,Japan,SSS-02
+CAND-020,STU-002,Demo Candidate 020,United States,SSS-03
+CAND-021,STU-003,Demo Candidate 021,United Kingdom,SSS-05
+CAND-022,STU-003,Demo Candidate 022,Spain,SSS-01
+CAND-023,STU-003,Demo Candidate 023,Poland,SSS-02
+CAND-024,STU-003,Demo Candidate 024,Japan,SSS-03
+CAND-025,STU-003,Demo Candidate 025,United States,SSS-04
+CAND-026,STU-003,Demo Candidate 026,United Kingdom,SSS-05
+CAND-027,STU-003,Demo Candidate 027,Spain,SSS-01
+CAND-028,STU-003,Demo Candidate 028,Poland,SSS-02
+CAND-029,STU-003,Demo Candidate 029,Japan,SSS-03
+CAND-030,STU-003,Demo Candidate 030,United States,SSS-04
+CAND-031,STU-004,Demo Candidate 031,United Kingdom,SSS-01
+CAND-032,STU-004,Demo Candidate 032,Spain,SSS-02
+CAND-033,STU-004,Demo Candidate 033,Poland,SSS-03
+CAND-034,STU-004,Demo Candidate 034,Japan,SSS-04
+CAND-035,STU-004,Demo Candidate 035,United States,SSS-05
+CAND-036,STU-004,Demo Candidate 036,United Kingdom,SSS-01
+CAND-037,STU-004,Demo Candidate 037,Spain,SSS-02
+CAND-038,STU-004,Demo Candidate 038,Poland,SSS-03
+CAND-039,STU-004,Demo Candidate 039,Japan,SSS-04
+CAND-040,STU-004,Demo Candidate 040,United States,SSS-05
+CAND-041,STU-005,Demo Candidate 041,United Kingdom,SSS-02
+CAND-042,STU-005,Demo Candidate 042,Spain,SSS-03
+CAND-043,STU-005,Demo Candidate 043,Poland,SSS-04
+CAND-044,STU-005,Demo Candidate 044,Japan,SSS-05
+CAND-045,STU-005,Demo Candidate 045,United States,SSS-01
+CAND-046,STU-005,Demo Candidate 046,United Kingdom,SSS-02
+CAND-047,STU-005,Demo Candidate 047,Spain,SSS-03
+CAND-048,STU-005,Demo Candidate 048,Poland,SSS-04
+CAND-049,STU-005,Demo Candidate 049,Japan,SSS-05
+CAND-050,STU-005,Demo Candidate 050,United States,SSS-01
+CAND-051,STU-006,Demo Candidate 051,United Kingdom,SSS-03
+CAND-052,STU-006,Demo Candidate 052,Spain,SSS-04
+CAND-053,STU-006,Demo Candidate 053,Poland,SSS-05
+CAND-054,STU-006,Demo Candidate 054,Japan,SSS-01
+CAND-055,STU-006,Demo Candidate 055,United States,SSS-02
+CAND-056,STU-006,Demo Candidate 056,United Kingdom,SSS-03
+CAND-057,STU-006,Demo Candidate 057,Spain,SSS-04
+CAND-058,STU-006,Demo Candidate 058,Poland,SSS-05
+CAND-059,STU-006,Demo Candidate 059,Japan,SSS-01
+CAND-060,STU-006,Demo Candidate 060,United States,SSS-02
+CAND-061,STU-007,Demo Candidate 061,United Kingdom,SSS-04
+CAND-062,STU-007,Demo Candidate 062,Spain,SSS-05
+CAND-063,STU-007,Demo Candidate 063,Poland,SSS-01
+CAND-064,STU-007,Demo Candidate 064,Japan,SSS-02
+CAND-065,STU-007,Demo Candidate 065,United States,SSS-03
+CAND-066,STU-007,Demo Candidate 066,United Kingdom,SSS-04
+CAND-067,STU-007,Demo Candidate 067,Spain,SSS-05
+CAND-068,STU-007,Demo Candidate 068,Poland,SSS-01
+CAND-069,STU-007,Demo Candidate 069,Japan,SSS-02
+CAND-070,STU-007,Demo Candidate 070,United States,SSS-03
+CAND-071,STU-008,Demo Candidate 071,United Kingdom,SSS-05
+CAND-072,STU-008,Demo Candidate 072,Spain,SSS-01
+CAND-073,STU-008,Demo Candidate 073,Poland,SSS-02
+CAND-074,STU-008,Demo Candidate 074,Japan,SSS-03
+CAND-075,STU-008,Demo Candidate 075,United States,SSS-04
+CAND-076,STU-008,Demo Candidate 076,United Kingdom,SSS-05
+CAND-077,STU-008,Demo Candidate 077,Spain,SSS-01
+CAND-078,STU-008,Demo Candidate 078,Poland,SSS-02
+CAND-079,STU-008,Demo Candidate 079,Japan,SSS-03
+CAND-080,STU-008,Demo Candidate 080,United States,SSS-04
+CAND-081,STU-009,Demo Candidate 081,United Kingdom,SSS-01
+CAND-082,STU-009,Demo Candidate 082,Spain,SSS-02
+CAND-083,STU-009,Demo Candidate 083,Poland,SSS-03
+CAND-084,STU-009,Demo Candidate 084,Japan,SSS-04
+CAND-085,STU-009,Demo Candidate 085,United States,SSS-05
+CAND-086,STU-009,Demo Candidate 086,United Kingdom,SSS-01
+CAND-087,STU-009,Demo Candidate 087,Spain,SSS-02
+CAND-088,STU-009,Demo Candidate 088,Poland,SSS-03
+CAND-089,STU-009,Demo Candidate 089,Japan,SSS-04
+CAND-090,STU-009,Demo Candidate 090,United States,SSS-05
+CAND-091,STU-010,Demo Candidate 091,United Kingdom,SSS-02
+CAND-092,STU-010,Demo Candidate 092,Spain,SSS-03
+CAND-093,STU-010,Demo Candidate 093,Poland,SSS-04
+CAND-094,STU-010,Demo Candidate 094,Japan,SSS-05
+CAND-095,STU-010,Demo Candidate 095,United States,SSS-01
+CAND-096,STU-010,Demo Candidate 096,United Kingdom,SSS-02
+CAND-097,STU-010,Demo Candidate 097,Spain,SSS-03
+CAND-098,STU-010,Demo Candidate 098,Poland,SSS-04
+CAND-099,STU-010,Demo Candidate 099,Japan,SSS-05
+CAND-100,STU-010,Demo Candidate 100,United States,SSS-01

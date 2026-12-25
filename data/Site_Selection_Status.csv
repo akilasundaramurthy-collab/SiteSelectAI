@@ -1,0 +1,191 @@
+snapshot_date,study_id,candidate_id,stage,outreach_status,outreach_request_open,next_action,decision_recorded,decision_rationale_ref,decision_evidence_ref
+2026-12-16,STU-001,CAND-001,Handover Complete,Interested,No,None,Yes,DEC-CAND-001-2026-12-16,DEC-EVID-CAND-001-2026-12-16
+2026-12-23,STU-001,CAND-001,Handover Complete,Interested,No,None,Yes,DEC-CAND-001-2026-12-23,DEC-EVID-CAND-001-2026-12-23
+2026-12-16,STU-001,CAND-002,Handover Complete,Interested,No,None,Yes,DEC-CAND-002-2026-12-16,DEC-EVID-CAND-002-2026-12-16
+2026-12-23,STU-001,CAND-002,Handover Complete,Interested,No,None,Yes,DEC-CAND-002-2026-12-23,DEC-EVID-CAND-002-2026-12-23
+2026-12-16,STU-001,CAND-003,Handover Complete,Interested,No,None,Yes,DEC-CAND-003-2026-12-16,DEC-EVID-CAND-003-2026-12-16
+2026-12-23,STU-001,CAND-003,Handover Complete,Interested,No,None,Yes,DEC-CAND-003-2026-12-23,DEC-EVID-CAND-003-2026-12-23
+2026-12-16,STU-001,CAND-004,Handover Complete,Interested,No,None,Yes,DEC-CAND-004-2026-12-16,DEC-EVID-CAND-004-2026-12-16
+2026-12-23,STU-001,CAND-004,Handover Complete,Interested,No,None,Yes,DEC-CAND-004-2026-12-23,DEC-EVID-CAND-004-2026-12-23
+2026-12-16,STU-001,CAND-005,Handover Complete,Interested,No,None,Yes,DEC-CAND-005-2026-12-16,DEC-EVID-CAND-005-2026-12-16
+2026-12-23,STU-001,CAND-005,Handover Complete,Interested,No,None,Yes,DEC-CAND-005-2026-12-23,DEC-EVID-CAND-005-2026-12-23
+2026-12-16,STU-001,CAND-006,Handover Complete,Interested,No,None,Yes,DEC-CAND-006-2026-12-16,DEC-EVID-CAND-006-2026-12-16
+2026-12-23,STU-001,CAND-006,Handover Complete,Interested,No,None,Yes,DEC-CAND-006-2026-12-23,DEC-EVID-CAND-006-2026-12-23
+2026-12-16,STU-001,CAND-007,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-23,STU-001,CAND-007,Handover Complete,Interested,No,None,Yes,DEC-CAND-007-2026-12-23,DEC-EVID-CAND-007-2026-12-23
+2026-12-16,STU-001,CAND-008,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-23,STU-001,CAND-008,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-16,STU-001,CAND-009,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-001,CAND-009,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-16,STU-001,CAND-010,Not Selected,Declined,No,None,Yes,,
+2026-12-23,STU-001,CAND-010,Not Selected,Declined,No,None,Yes,,
+2026-12-16,STU-002,CAND-011,Handover Complete,Interested,No,None,Yes,DEC-CAND-011-2026-12-16,DEC-EVID-CAND-011-2026-12-16
+2026-12-23,STU-002,CAND-011,Handover Complete,Interested,No,None,Yes,DEC-CAND-011-2026-12-23,DEC-EVID-CAND-011-2026-12-23
+2026-12-16,STU-002,CAND-012,Handover Complete,Interested,No,None,Yes,DEC-CAND-012-2026-12-16,DEC-EVID-CAND-012-2026-12-16
+2026-12-23,STU-002,CAND-012,Handover Complete,Interested,No,None,Yes,DEC-CAND-012-2026-12-23,DEC-EVID-CAND-012-2026-12-23
+2026-12-16,STU-002,CAND-013,Handover Complete,Interested,No,None,Yes,DEC-CAND-013-2026-12-16,DEC-EVID-CAND-013-2026-12-16
+2026-12-23,STU-002,CAND-013,Handover Complete,Interested,No,None,Yes,DEC-CAND-013-2026-12-23,DEC-EVID-CAND-013-2026-12-23
+2026-12-16,STU-002,CAND-014,Selected,Interested,No,Verify handover gates,Yes,DEC-CAND-014-2026-12-16,DEC-EVID-CAND-014-2026-12-16
+2026-12-23,STU-002,CAND-014,Handover Complete,Interested,No,None,Yes,DEC-CAND-014-2026-12-23,DEC-EVID-CAND-014-2026-12-23
+2026-12-16,STU-002,CAND-015,Selected,Interested,No,Verify handover gates,Yes,DEC-CAND-015-2026-12-16,DEC-EVID-CAND-015-2026-12-16
+2026-12-23,STU-002,CAND-015,Selected,Interested,No,Verify handover gates,Yes,DEC-CAND-015-2026-12-23,DEC-EVID-CAND-015-2026-12-23
+2026-12-16,STU-002,CAND-016,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-23,STU-002,CAND-016,Selected,Interested,No,Verify handover gates,Yes,DEC-CAND-016-2026-12-23,DEC-EVID-CAND-016-2026-12-23
+2026-12-16,STU-002,CAND-017,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-23,STU-002,CAND-017,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-16,STU-002,CAND-018,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-002,CAND-018,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-16,STU-002,CAND-019,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-002,CAND-019,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-16,STU-002,CAND-020,Not Selected,Declined,No,None,Yes,,
+2026-12-23,STU-002,CAND-020,Not Selected,Declined,No,None,Yes,,
+2026-12-16,STU-003,CAND-021,Handover Complete,Interested,No,None,Yes,DEC-CAND-021-2026-12-16,DEC-EVID-CAND-021-2026-12-16
+2026-12-23,STU-003,CAND-021,Handover Complete,Interested,No,None,Yes,DEC-CAND-021-2026-12-23,DEC-EVID-CAND-021-2026-12-23
+2026-12-16,STU-003,CAND-022,Handover Complete,Interested,No,None,Yes,DEC-CAND-022-2026-12-16,DEC-EVID-CAND-022-2026-12-16
+2026-12-23,STU-003,CAND-022,Handover Complete,Interested,No,None,Yes,DEC-CAND-022-2026-12-23,DEC-EVID-CAND-022-2026-12-23
+2026-12-16,STU-003,CAND-023,Selected,Interested,No,Verify handover gates,Yes,DEC-CAND-023-2026-12-16,DEC-EVID-CAND-023-2026-12-16
+2026-12-23,STU-003,CAND-023,Selected,Interested,No,Verify handover gates,Yes,DEC-CAND-023-2026-12-23,DEC-EVID-CAND-023-2026-12-23
+2026-12-16,STU-003,CAND-024,Selected,Interested,No,Verify handover gates,Yes,DEC-CAND-024-2026-12-16,DEC-EVID-CAND-024-2026-12-16
+2026-12-23,STU-003,CAND-024,Selected,Interested,No,Verify handover gates,Yes,DEC-CAND-024-2026-12-23,DEC-EVID-CAND-024-2026-12-23
+2026-12-16,STU-003,CAND-025,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-23,STU-003,CAND-025,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-16,STU-003,CAND-026,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-23,STU-003,CAND-026,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-16,STU-003,CAND-027,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-003,CAND-027,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-16,STU-003,CAND-028,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-003,CAND-028,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-16,STU-003,CAND-029,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-003,CAND-029,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-16,STU-003,CAND-030,Not Selected,Declined,No,None,Yes,,
+2026-12-23,STU-003,CAND-030,Not Selected,Declined,No,None,Yes,,
+2026-12-16,STU-004,CAND-031,Handover Complete,Interested,No,None,Yes,DEC-CAND-031-2026-12-16,DEC-EVID-CAND-031-2026-12-16
+2026-12-23,STU-004,CAND-031,Handover Complete,Interested,No,None,Yes,DEC-CAND-031-2026-12-23,DEC-EVID-CAND-031-2026-12-23
+2026-12-16,STU-004,CAND-032,Handover Complete,Interested,No,None,Yes,DEC-CAND-032-2026-12-16,DEC-EVID-CAND-032-2026-12-16
+2026-12-23,STU-004,CAND-032,Handover Complete,Interested,No,None,Yes,DEC-CAND-032-2026-12-23,DEC-EVID-CAND-032-2026-12-23
+2026-12-16,STU-004,CAND-033,Handover Complete,Interested,No,None,Yes,DEC-CAND-033-2026-12-16,DEC-EVID-CAND-033-2026-12-16
+2026-12-23,STU-004,CAND-033,Handover Complete,Interested,No,None,Yes,DEC-CAND-033-2026-12-23,DEC-EVID-CAND-033-2026-12-23
+2026-12-16,STU-004,CAND-034,Handover Complete,Interested,No,None,Yes,DEC-CAND-034-2026-12-16,DEC-EVID-CAND-034-2026-12-16
+2026-12-23,STU-004,CAND-034,Handover Complete,Interested,No,None,Yes,DEC-CAND-034-2026-12-23,DEC-EVID-CAND-034-2026-12-23
+2026-12-16,STU-004,CAND-035,Handover Complete,Interested,No,None,Yes,DEC-CAND-035-2026-12-16,DEC-EVID-CAND-035-2026-12-16
+2026-12-23,STU-004,CAND-035,Handover Complete,Interested,No,None,Yes,DEC-CAND-035-2026-12-23,DEC-EVID-CAND-035-2026-12-23
+2026-12-16,STU-004,CAND-036,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-23,STU-004,CAND-036,Handover Complete,Interested,No,None,Yes,DEC-CAND-036-2026-12-23,DEC-EVID-CAND-036-2026-12-23
+2026-12-16,STU-004,CAND-037,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-004,CAND-037,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-16,STU-004,CAND-038,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-004,CAND-038,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-16,STU-004,CAND-039,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-004,CAND-039,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-16,STU-004,CAND-040,Not Selected,Declined,No,None,Yes,,
+2026-12-23,STU-004,CAND-040,Not Selected,Declined,No,None,Yes,,
+2026-12-23,STU-005,CAND-041,Handover Complete,Interested,No,None,Yes,DEC-CAND-041-2026-12-23,DEC-EVID-CAND-041-2026-12-23
+2026-12-23,STU-005,CAND-042,Handover Complete,Interested,No,None,Yes,DEC-CAND-042-2026-12-23,DEC-EVID-CAND-042-2026-12-23
+2026-12-23,STU-005,CAND-043,Handover Complete,Interested,No,None,Yes,DEC-CAND-043-2026-12-23,DEC-EVID-CAND-043-2026-12-23
+2026-12-23,STU-005,CAND-044,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-23,STU-005,CAND-045,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-23,STU-005,CAND-046,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-005,CAND-047,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-005,CAND-048,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-005,CAND-049,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-005,CAND-050,Not Selected,Declined,No,None,Yes,,
+2026-12-16,STU-006,CAND-051,Handover Complete,Interested,No,None,Yes,DEC-CAND-051-2026-12-16,DEC-EVID-CAND-051-2026-12-16
+2026-12-23,STU-006,CAND-051,Handover Complete,Interested,No,None,Yes,DEC-CAND-051-2026-12-23,DEC-EVID-CAND-051-2026-12-23
+2026-12-16,STU-006,CAND-052,Handover Complete,Interested,No,None,Yes,DEC-CAND-052-2026-12-16,DEC-EVID-CAND-052-2026-12-16
+2026-12-23,STU-006,CAND-052,Handover Complete,Interested,No,None,Yes,DEC-CAND-052-2026-12-23,DEC-EVID-CAND-052-2026-12-23
+2026-12-16,STU-006,CAND-053,Handover Complete,Interested,No,None,Yes,DEC-CAND-053-2026-12-16,DEC-EVID-CAND-053-2026-12-16
+2026-12-23,STU-006,CAND-053,Handover Complete,Interested,No,None,Yes,DEC-CAND-053-2026-12-23,DEC-EVID-CAND-053-2026-12-23
+2026-12-16,STU-006,CAND-054,Selected,Interested,No,Verify handover gates,Yes,DEC-CAND-054-2026-12-16,DEC-EVID-CAND-054-2026-12-16
+2026-12-23,STU-006,CAND-054,Handover Complete,Interested,No,None,Yes,DEC-CAND-054-2026-12-23,DEC-EVID-CAND-054-2026-12-23
+2026-12-16,STU-006,CAND-055,Selected,Interested,No,Verify handover gates,Yes,DEC-CAND-055-2026-12-16,DEC-EVID-CAND-055-2026-12-16
+2026-12-23,STU-006,CAND-055,Handover Submitted,Interested,No,Await acceptance,Yes,DEC-CAND-055-2026-12-23,DEC-EVID-CAND-055-2026-12-23
+2026-12-16,STU-006,CAND-056,Selected,Interested,No,Verify handover gates,Yes,DEC-CAND-056-2026-12-16,DEC-EVID-CAND-056-2026-12-16
+2026-12-23,STU-006,CAND-056,Handover Returned,Interested,No,Correct returned package,Yes,DEC-CAND-056-2026-12-23,DEC-EVID-CAND-056-2026-12-23
+2026-12-16,STU-006,CAND-057,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-23,STU-006,CAND-057,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-16,STU-006,CAND-058,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-23,STU-006,CAND-058,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-16,STU-006,CAND-059,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-006,CAND-059,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-16,STU-006,CAND-060,Not Selected,Declined,No,None,Yes,,
+2026-12-23,STU-006,CAND-060,Not Selected,Declined,No,None,Yes,,
+2026-12-16,STU-007,CAND-061,Handover Complete,Interested,No,None,Yes,DEC-CAND-061-2026-12-16,DEC-EVID-CAND-061-2026-12-16
+2026-12-23,STU-007,CAND-061,Handover Complete,Interested,No,None,Yes,DEC-CAND-061-2026-12-23,DEC-EVID-CAND-061-2026-12-23
+2026-12-16,STU-007,CAND-062,Handover Complete,Interested,No,None,Yes,DEC-CAND-062-2026-12-16,DEC-EVID-CAND-062-2026-12-16
+2026-12-23,STU-007,CAND-062,Handover Complete,Interested,No,None,Yes,DEC-CAND-062-2026-12-23,DEC-EVID-CAND-062-2026-12-23
+2026-12-16,STU-007,CAND-063,Handover Complete,Interested,No,None,Yes,DEC-CAND-063-2026-12-16,DEC-EVID-CAND-063-2026-12-16
+2026-12-23,STU-007,CAND-063,Handover Complete,Interested,No,None,Yes,DEC-CAND-063-2026-12-23,DEC-EVID-CAND-063-2026-12-23
+2026-12-16,STU-007,CAND-064,Handover Complete,Interested,No,None,Yes,DEC-CAND-064-2026-12-16,DEC-EVID-CAND-064-2026-12-16
+2026-12-23,STU-007,CAND-064,Handover Complete,Interested,No,None,Yes,DEC-CAND-064-2026-12-23,DEC-EVID-CAND-064-2026-12-23
+2026-12-16,STU-007,CAND-065,Handover Complete,Interested,No,None,Yes,DEC-CAND-065-2026-12-16,DEC-EVID-CAND-065-2026-12-16
+2026-12-23,STU-007,CAND-065,Handover Complete,Interested,No,None,Yes,DEC-CAND-065-2026-12-23,DEC-EVID-CAND-065-2026-12-23
+2026-12-16,STU-007,CAND-066,Selected,Interested,No,Verify handover gates,Yes,DEC-CAND-066-2026-12-16,DEC-EVID-CAND-066-2026-12-16
+2026-12-23,STU-007,CAND-066,Selected,Interested,No,Verify handover gates,Yes,DEC-CAND-066-2026-12-23,DEC-EVID-CAND-066-2026-12-23
+2026-12-16,STU-007,CAND-067,Selected,Interested,No,Verify handover gates,Yes,DEC-CAND-067-2026-12-16,DEC-EVID-CAND-067-2026-12-16
+2026-12-23,STU-007,CAND-067,Selected,Interested,No,Verify handover gates,Yes,DEC-CAND-067-2026-12-23,DEC-EVID-CAND-067-2026-12-23
+2026-12-16,STU-007,CAND-068,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-007,CAND-068,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-16,STU-007,CAND-069,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-007,CAND-069,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-16,STU-007,CAND-070,Not Selected,Declined,No,None,Yes,,
+2026-12-23,STU-007,CAND-070,Not Selected,Declined,No,None,Yes,,
+2026-12-16,STU-008,CAND-071,Handover Complete,Interested,No,None,Yes,DEC-CAND-071-2026-12-16,DEC-EVID-CAND-071-2026-12-16
+2026-12-23,STU-008,CAND-071,Handover Complete,Interested,No,None,Yes,DEC-CAND-071-2026-12-23,DEC-EVID-CAND-071-2026-12-23
+2026-12-16,STU-008,CAND-072,Handover Complete,Interested,No,None,Yes,DEC-CAND-072-2026-12-16,DEC-EVID-CAND-072-2026-12-16
+2026-12-23,STU-008,CAND-072,Handover Complete,Interested,No,None,Yes,DEC-CAND-072-2026-12-23,DEC-EVID-CAND-072-2026-12-23
+2026-12-16,STU-008,CAND-073,Handover Complete,Interested,No,None,Yes,DEC-CAND-073-2026-12-16,DEC-EVID-CAND-073-2026-12-16
+2026-12-23,STU-008,CAND-073,Handover Complete,Interested,No,None,Yes,DEC-CAND-073-2026-12-23,DEC-EVID-CAND-073-2026-12-23
+2026-12-16,STU-008,CAND-074,Handover Complete,Interested,No,None,Yes,DEC-CAND-074-2026-12-16,DEC-EVID-CAND-074-2026-12-16
+2026-12-23,STU-008,CAND-074,Handover Complete,Interested,No,None,Yes,DEC-CAND-074-2026-12-23,DEC-EVID-CAND-074-2026-12-23
+2026-12-16,STU-008,CAND-075,Handover Complete,Interested,No,None,Yes,DEC-CAND-075-2026-12-16,DEC-EVID-CAND-075-2026-12-16
+2026-12-23,STU-008,CAND-075,Handover Complete,Interested,No,None,Yes,DEC-CAND-075-2026-12-23,DEC-EVID-CAND-075-2026-12-23
+2026-12-16,STU-008,CAND-076,Handover Complete,Interested,No,None,Yes,DEC-CAND-076-2026-12-16,DEC-EVID-CAND-076-2026-12-16
+2026-12-23,STU-008,CAND-076,Handover Complete,Interested,No,None,Yes,DEC-CAND-076-2026-12-23,DEC-EVID-CAND-076-2026-12-23
+2026-12-16,STU-008,CAND-077,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-23,STU-008,CAND-077,Handover Complete,Interested,No,None,Yes,DEC-CAND-077-2026-12-23,DEC-EVID-CAND-077-2026-12-23
+2026-12-16,STU-008,CAND-078,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-23,STU-008,CAND-078,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-16,STU-008,CAND-079,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-008,CAND-079,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-16,STU-008,CAND-080,Not Selected,Declined,No,None,Yes,,
+2026-12-23,STU-008,CAND-080,Not Selected,Declined,No,None,Yes,,
+2026-12-16,STU-009,CAND-081,Handover Complete,Interested,No,None,Yes,DEC-CAND-081-2026-12-16,DEC-EVID-CAND-081-2026-12-16
+2026-12-23,STU-009,CAND-081,Handover Complete,Interested,No,None,Yes,DEC-CAND-081-2026-12-23,DEC-EVID-CAND-081-2026-12-23
+2026-12-16,STU-009,CAND-082,Handover Complete,Interested,No,None,Yes,DEC-CAND-082-2026-12-16,DEC-EVID-CAND-082-2026-12-16
+2026-12-23,STU-009,CAND-082,Handover Complete,Interested,No,None,Yes,DEC-CAND-082-2026-12-23,DEC-EVID-CAND-082-2026-12-23
+2026-12-16,STU-009,CAND-083,Handover Complete,Interested,No,None,Yes,DEC-CAND-083-2026-12-16,DEC-EVID-CAND-083-2026-12-16
+2026-12-23,STU-009,CAND-083,Handover Complete,Interested,No,None,Yes,DEC-CAND-083-2026-12-23,DEC-EVID-CAND-083-2026-12-23
+2026-12-16,STU-009,CAND-084,Handover Complete,Interested,No,None,Yes,DEC-CAND-084-2026-12-16,DEC-EVID-CAND-084-2026-12-16
+2026-12-23,STU-009,CAND-084,Handover Complete,Interested,No,None,Yes,DEC-CAND-084-2026-12-23,DEC-EVID-CAND-084-2026-12-23
+2026-12-16,STU-009,CAND-085,Handover Complete,Interested,No,None,Yes,DEC-CAND-085-2026-12-16,DEC-EVID-CAND-085-2026-12-16
+2026-12-23,STU-009,CAND-085,Handover Complete,Interested,No,None,Yes,DEC-CAND-085-2026-12-23,DEC-EVID-CAND-085-2026-12-23
+2026-12-16,STU-009,CAND-086,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-23,STU-009,CAND-086,Handover Complete,Interested,No,None,Yes,DEC-CAND-086-2026-12-23,DEC-EVID-CAND-086-2026-12-23
+2026-12-16,STU-009,CAND-087,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-23,STU-009,CAND-087,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-16,STU-009,CAND-088,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-009,CAND-088,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-16,STU-009,CAND-089,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-009,CAND-089,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-16,STU-009,CAND-090,Not Selected,Declined,No,None,Yes,,
+2026-12-23,STU-009,CAND-090,Not Selected,Declined,No,None,Yes,,
+2026-12-16,STU-010,CAND-091,Handover Complete,Interested,No,None,Yes,DEC-CAND-091-2026-12-16,DEC-EVID-CAND-091-2026-12-16
+2026-12-23,STU-010,CAND-091,Handover Complete,Interested,No,None,Yes,DEC-CAND-091-2026-12-23,DEC-EVID-CAND-091-2026-12-23
+2026-12-16,STU-010,CAND-092,Handover Complete,Interested,No,None,Yes,DEC-CAND-092-2026-12-16,DEC-EVID-CAND-092-2026-12-16
+2026-12-23,STU-010,CAND-092,Handover Complete,Interested,No,None,Yes,DEC-CAND-092-2026-12-23,DEC-EVID-CAND-092-2026-12-23
+2026-12-16,STU-010,CAND-093,Handover Complete,Interested,No,None,Yes,DEC-CAND-093-2026-12-16,DEC-EVID-CAND-093-2026-12-16
+2026-12-23,STU-010,CAND-093,Handover Complete,Interested,No,None,Yes,DEC-CAND-093-2026-12-23,DEC-EVID-CAND-093-2026-12-23
+2026-12-16,STU-010,CAND-094,Selected,Interested,No,Verify handover gates,Yes,DEC-CAND-094-2026-12-16,DEC-EVID-CAND-094-2026-12-16
+2026-12-23,STU-010,CAND-094,Handover Complete,Interested,No,None,Yes,DEC-CAND-094-2026-12-23,DEC-EVID-CAND-094-2026-12-23
+2026-12-16,STU-010,CAND-095,Selected,Interested,No,Verify handover gates,Yes,DEC-CAND-095-2026-12-16,DEC-EVID-CAND-095-2026-12-16
+2026-12-23,STU-010,CAND-095,Handover Complete,Interested,No,None,Yes,DEC-CAND-095-2026-12-23,DEC-EVID-CAND-095-2026-12-23
+2026-12-16,STU-010,CAND-096,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-23,STU-010,CAND-096,Selected,Interested,No,Verify handover gates,Yes,DEC-CAND-096-2026-12-23,DEC-EVID-CAND-096-2026-12-23
+2026-12-16,STU-010,CAND-097,Feasibility,Interested,No,Review feasibility,No,,
+2026-12-23,STU-010,CAND-097,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-16,STU-010,CAND-098,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-010,CAND-098,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-16,STU-010,CAND-099,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-23,STU-010,CAND-099,Outreach,Awaiting Response,Yes,Follow-up review,No,,
+2026-12-16,STU-010,CAND-100,Not Selected,Declined,No,None,Yes,,
+2026-12-23,STU-010,CAND-100,Not Selected,Declined,No,None,Yes,,

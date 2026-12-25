@@ -1,0 +1,2 @@
+# Full development stack, including tests. Install only during authorized setup.
+-e .[test]

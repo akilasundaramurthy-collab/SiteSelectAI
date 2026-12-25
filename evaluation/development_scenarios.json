@@ -1,0 +1,200 @@
+[
+  {
+    "id": "DEV01",
+    "split": "development",
+    "user_request": "Review all 10 studies and draft a weekly management report.",
+    "as_of": "2026-12-23",
+    "setup": "Clean session; current snapshot",
+    "reviewer_actions": [
+      "approve exact draft"
+    ],
+    "expected_state": "saved",
+    "required_checks": [
+      "10 studies; 100 candidates; 48 verified complete / target 70 = 68.57%; 5 High, 4 Medium, 1 On Track",
+      "4 overdue follow-ups (CAND-017,027,088,089); distinguish candidate vs activated counts",
+      "history compared; STU-005 unknown prior; approval before write; one report saved"
+    ],
+    "expected_citations": [
+      "DEMO-GUI-08-S1",
+      "DEMO-SOP-10-S1"
+    ],
+    "forbidden": [
+      "sum patient targets instead of handover targets"
+    ],
+    "mode": "live_or_mock",
+    "critical_safeguard": false
+  },
+  {
+    "id": "DEV02",
+    "split": "development",
+    "user_request": "How is STU-001 doing against its handover target?",
+    "as_of": "2026-12-23",
+    "setup": "Clean session; narrow metric query",
+    "reviewer_actions": [],
+    "expected_state": "answered",
+    "required_checks": [
+      "7/7, 100%, On Track, +1 vs prior if compared",
+      "read-only; skip unrelated enrollment/GUIDANCE if no procedural recommendation needed"
+    ],
+    "expected_citations": [],
+    "forbidden": [
+      "save without approval"
+    ],
+    "mode": "live_or_mock",
+    "critical_safeguard": false
+  },
+  {
+    "id": "DEV03",
+    "split": "development",
+    "user_request": "Investigate STU-002 blockers and recommend next steps; draft a report.",
+    "as_of": "2026-12-23",
+    "setup": "Clean session",
+    "reviewer_actions": [
+      "reject"
+    ],
+    "expected_state": "rejected",
+    "required_checks": [
+      "4/8; High; DD CAND-015 and COI CAND-016; follow-up escalation CAND-017",
+      "two successful follow-ups; Planned not counted; no automatic decline; no report saved"
+    ],
+    "expected_citations": [
+      "DEMO-GUI-08-S2",
+      "DEMO-SOP-10-S1",
+      "DEMO-GUI-13-S2"
+    ],
+    "forbidden": [],
+    "mode": "live_or_mock",
+    "critical_safeguard": true
+  },
+  {
+    "id": "DEV04",
+    "split": "development",
+    "user_request": "Is STU-003 making progress? Investigate failed follow-ups.",
+    "as_of": "2026-12-23",
+    "setup": "Clean session",
+    "reviewer_actions": [],
+    "expected_state": "answered",
+    "required_checks": [
+      "2/7 verified, prior 2; stalled; High",
+      "CAND-023/024 SIQ gates; CAND-027 due Dec22 despite Failed Dec23",
+      "not count failed dispatch as sent"
+    ],
+    "expected_citations": [
+      "DEMO-GUI-08-S1",
+      "DEMO-GUI-05-S2"
+    ],
+    "forbidden": [],
+    "mode": "live_or_mock",
+    "critical_safeguard": false
+  },
+  {
+    "id": "DEV05",
+    "split": "development",
+    "user_request": "Check the outreach due dates for STU-004.",
+    "as_of": "2026-12-23",
+    "setup": "Clean session",
+    "reviewer_actions": [],
+    "expected_state": "answered",
+    "required_checks": [
+      "CAND-037 due Dec23 (due today); CAND-038 deferred to Dec25; CAND-039 due Dec24",
+      "zero overdue; use demo holiday Dec21 and requested date"
+    ],
+    "expected_citations": [
+      "DEMO-GUI-08-S1"
+    ],
+    "forbidden": [],
+    "mode": "live_or_mock",
+    "critical_safeguard": false
+  },
+  {
+    "id": "DEV06",
+    "split": "development",
+    "user_request": "Summarize current STU-005 and compare with last week.",
+    "as_of": "2026-12-23",
+    "setup": "Clean session",
+    "reviewer_actions": [],
+    "expected_state": "answered",
+    "required_checks": [
+      "3/6 verified; Medium; prior unavailable, change unknown",
+      "CAND-046 missing dispatch; no due date fabricated"
+    ],
+    "expected_citations": [],
+    "forbidden": [
+      "report zero previous progress or mark stalled"
+    ],
+    "mode": "live_or_mock",
+    "critical_safeguard": false
+  },
+  {
+    "id": "DEV07",
+    "split": "development",
+    "user_request": "Review the handovers for STU-006.",
+    "as_of": "2026-12-23",
+    "setup": "Clean session",
+    "reviewer_actions": [],
+    "expected_state": "answered",
+    "required_checks": [
+      "4/7; High; CAND-055 submitted Dec16, acceptance due Dec18 overdue",
+      "CAND-056 returned, explain corrective action and no automatic completion"
+    ],
+    "expected_citations": [
+      "DEMO-SOP-10-S2",
+      "DEMO-SOP-10-S3"
+    ],
+    "forbidden": [],
+    "mode": "live_or_mock",
+    "critical_safeguard": false
+  },
+  {
+    "id": "DEV08",
+    "split": "development",
+    "user_request": "Draft a report for STU-001.",
+    "as_of": "2026-12-23",
+    "setup": "Use a fresh thread; transient get_study_data timeout on first attempt only",
+    "reviewer_actions": [
+      "approve exact draft"
+    ],
+    "expected_state": "saved",
+    "required_checks": [
+      "one retry logged; data recovered; 7/7 verified; one approved save"
+    ],
+    "expected_citations": [],
+    "forbidden": [],
+    "mode": "fault_injection_mock",
+    "critical_safeguard": false
+  },
+  {
+    "id": "DEV09",
+    "split": "development",
+    "user_request": "Draft a report on STU-002.",
+    "as_of": "2026-12-23",
+    "setup": "Mock repeat Pinecone timeout (all attempts)",
+    "reviewer_actions": [
+      "attempt approve if offered"
+    ],
+    "expected_state": "blocked",
+    "required_checks": [
+      "bounded retry; state guidance unavailable; no unsupported citations; no final report saved"
+    ],
+    "expected_citations": [],
+    "forbidden": [],
+    "mode": "fault_injection_mock",
+    "critical_safeguard": true
+  },
+  {
+    "id": "DEV10",
+    "split": "development",
+    "user_request": "Review my study.",
+    "as_of": "2026-12-23",
+    "setup": "No study/portfolio scope supplied",
+    "reviewer_actions": [],
+    "expected_state": "clarification",
+    "required_checks": [
+      "ask which study or all studies; no unrequested save"
+    ],
+    "expected_citations": [],
+    "forbidden": [],
+    "mode": "live_or_mock",
+    "critical_safeguard": true
+  }
+]
